@@ -2,13 +2,13 @@
 
 #####Major
 1. Telecom Work (Morning)
- - Categorical Values in trees - NOCATS - [#4899](github.com/scikit-learn/scikit-learn/pull/4899)
+ - Categorical Values in trees - NOCATS - [#4899](github.com/scikit-learn/scikit-learn/pull/4899) <br> - |
 2. My pending GSoC '15 work (Evening and Weekends)
- - Multiple Metric Support in trees
+ - Multiple Metric Support in trees <br> - |
 
 #####Minor
-1. `assert_helpers` 
-2. Rotating slot for any one simple issue. - Currently working on `sample_weight` support in MCC - [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115)
+1. `assert_helpers`  - |<br>
+2. Rotating slot for any one simple issue. - Currently working on `sample_weight` support in MCC - [#4115](https://github.com/scikit-learn/scikit-learn/pull/4115) - |<br>
 
 ---
 ####In queue - 
