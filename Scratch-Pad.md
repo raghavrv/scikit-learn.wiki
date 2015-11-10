@@ -1,9 +1,9 @@
 ####Current working stack (Stuff that I am working on ATM)
 
 #####Major
-1. Telecom Work
+1. Telecom Work (Morning)
  - Categorical Values in trees - NOCATS - [#4899](github.com/scikit-learn/scikit-learn/pull/4899)
-2. My pending GSoC '15 work
+2. My pending GSoC '15 work (Evening and Weekends)
  - Multiple Metric Support in trees
 
 #####Minor
