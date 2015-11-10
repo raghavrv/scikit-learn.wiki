@@ -32,5 +32,9 @@
 
  - Example docs for all the classes
 
+ - Extensive CV tutorial
+
+ - Generalized CV and early stopping
+
 #####Minor
 1. Partial fit tests - #3907
